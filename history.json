@@ -586,5 +586,12 @@
   "theme": "AI at work: jobs, monitoring and automation",
   "release": "short-20261210-174220",
   "video_url": "https://github.com/amanhkhan99-del/ai-shorts-bot/releases/download/short-20261210-174220/short_20261210_173801_small.mp4"
+ },
+ {
+  "time": "2026-12-10T20:32:15+00:00",
+  "title": "How Your AI Prompts Can Leak to Other Users",
+  "theme": "how AI chatbots use the data you type",
+  "release": "short-20261210-203212",
+  "video_url": "https://github.com/amanhkhan99-del/ai-shorts-bot/releases/download/short-20261210-203212/short_20261210_203023_small.mp4"
  }
 ]
